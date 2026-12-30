@@ -1,21 +1,18 @@
 # Metatrader buy and sell functions
 
-<!-- START_HEADER -->
 
-Youtube:  
+Youtube:
 https://youtu.be/iL7aA_v7weg
 
 For a broker with fast execution and tight spreads sign up to IC Markets using our affiliate link <br>
 https://orchardforex.com/ic
 
 
-<!-- END_HEADER -->
 
 ## Description
 
 A series of helper functions to make it easier when dealing with profit and loss in opposite directions with buy and sell trades.
 
-<!-- START_FOOTER -->
 ### Warning
 
 This is not to be used for live trading
@@ -73,7 +70,3 @@ ALSO, SINCE THE TRADES HAVE NOT BEEN EXECUTED, THE RESULTS MAY HAVE UNDER-OR-OVE
 IF ANY, OF CERTAIN MARKET FACTORS, SUCH AS LACK OF LIQUIDITY. SIMULATED TRADING PROGRAMS IN GENERAL
 ARE ALSO SUBJECT TO THE FACT THAT THEY ARE DESIGNED WITH THE BENEFIT OF HINDSIGHT.
 NO REPRESENTATION IS BEING MADE THAN ANY ACCOUNT WILL OR IS LIKELY TO ACHIEVE PROFIT OR LOSSES SIMILAR TO THOSE SHOWN.
-
-<!-- END_FOOTER -->
-
-
