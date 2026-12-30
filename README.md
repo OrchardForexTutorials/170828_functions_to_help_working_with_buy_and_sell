@@ -13,6 +13,8 @@ https://orchardforex.com/ic
 
 A series of helper functions to make it easier when dealing with profit and loss in opposite directions with buy and sell trades.
 
+This has been updated now. See the updated video at https://youtu.be/OOTKn-kx7YA
+
 ### Warning
 
 This is not to be used for live trading
